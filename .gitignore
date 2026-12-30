@@ -1,0 +1,5 @@
+build/
+*.xcodeproj/
+local.env
+.DS_Store
+ARDesk/DeskcastToken.swift
